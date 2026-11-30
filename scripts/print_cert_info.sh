@@ -54,7 +54,7 @@ SHA1_RAW=$(openssl dgst -sha1   "$TMP_DER")
 SHA256_RAW=$(openssl dgst -sha256 "$TMP_DER")
 
 echo "=== 证书指纹 ==="
-echo "MD5:    $(fmt_fingerprint "$MD5_RAW")"
+echo "MD5:    $(echo "$MD5_RAW" | awk '{print $NF}' | tr '[:lower:]' '[:upper:]')"
 echo "SHA1:   $(fmt_fingerprint "$SHA1_RAW")"
 echo "SHA256: $(fmt_fingerprint "$SHA256_RAW")"
 echo ""
@@ -68,4 +68,4 @@ PUB_MD5_RAW=$(openssl x509 -inform DER -in "$TMP_DER" -pubkey -noout \
   | openssl pkey -pubin -outform DER \
   | openssl dgst -md5)
 echo "=== 公钥 MD5 ==="
-echo "$(fmt_fingerprint "$PUB_MD5_RAW")"
+echo "$(echo "$PUB_MD5_RAW" | awk '{print $NF}' | tr '[:lower:]' '[:upper:]')"
