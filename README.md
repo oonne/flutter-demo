@@ -39,6 +39,9 @@ flutter 基础项目
 ## 新项目需要重新生成签名文件
 tsx ./scripts/generate_keystore.ts
 
+打印证书的公钥和证书MD5指纹(用于备案、上传到应用商店等)
+sh ./scripts/print_keystore_info.sh
+
 ## 安装依赖
 flutter pub get
 
