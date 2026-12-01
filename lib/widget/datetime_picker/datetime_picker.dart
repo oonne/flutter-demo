@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:board_datetime_picker/board_datetime_picker.dart';
 
 BoardPickerLanguages _getLanguageConfig(String locale) {

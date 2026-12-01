@@ -649,7 +649,16 @@ class $$DemosTableTableManager
                 demoBoolField: demoBoolField,
               ),
           withReferenceMapper: (p0) => p0
-              .map((e) => (e.readTable(table), BaseReferences(db, table, e)))
+              .map(
+                (e) => (
+                  e.readTable<$DemosTable, Demo>(table),
+                  BaseReferences<_$DemoDatabase, $DemosTable, Demo>(
+                    db,
+                    table,
+                    e,
+                  ),
+                ),
+              )
               .toList(),
           prefetchHooksCallback: null,
         ),

@@ -18,12 +18,12 @@ dependencies:
   logging: ^1.3.0
   flutter_dotenv: ^6.0.1
   shared_preferences: ^2.5.2
-  flutter_svg: ^2.0.17
+  flutter_svg: ^2.5.1
   mobile_scanner: ^7.2.0
   audioplayers: ^6.4.0
   provider: ^6.1.2
   go_router: ^17.2.3
-  board_datetime_picker: ^2.5.0
+  board_datetime_picker: ^3.0.0
   package_info_plus: ^10.1.0
   event_bus: ^2.0.1
   device_info_plus: ^13.1.0
@@ -40,6 +40,8 @@ dependencies:
   path: ^1.9.0
   decimal: ^3.2.4
   permission_handler: ^12.0.3
+  material_ui: ^1.11.0
+  cupertino_ui: ^1.1.7
 
 dev_dependencies:
   flutter_test:
@@ -51,6 +53,9 @@ dev_dependencies:
   
 dependency_overrides:
   objective_c: 9.6.0
+  vector_graphics: 1.3.2
+  vector_graphics_codec: 1.2.0
+  vector_graphics_compiler: 1.3.8
 
 flutter:
   generate: true
