@@ -77,8 +77,7 @@ class AdManager {
     try {
       // 调用穿山甲SDK的注册方法，配置所有必要参数
       await FlutterUnionad.register(
-        androidAppId: PlatformAdConfig.appId,
-        iosAppId: PlatformAdConfig.appId,
+        appId: PlatformAdConfig.appId,
         appName: PlatformAdConfig.appName,
         useMediation: false, // 是否使用聚合功能
         // 用户相关配置

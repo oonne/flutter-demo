@@ -224,8 +224,7 @@ class _SplashAdWidgetState extends State<SplashAdWidget> {
       width: screenWidth,
       height: adHeight,
       child: FlutterUnionadSplashAdView(
-        androidCodeId: splashCodeId,
-        iosCodeId: splashCodeId,
+        codeId: splashCodeId,
 
         // 功能配置
         supportDeepLink: true, // 是否支持DeepLink深度链接

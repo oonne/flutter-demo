@@ -141,8 +141,7 @@ class _BannerAdWidgetState extends State<BannerAdWidget> {
         final codeId = getBannerCodeId(sizeKey);
         
         return FlutterUnionadBannerView(
-          androidCodeId: codeId,
-          iosCodeId: codeId,
+          codeId: codeId,
           
           width: screenWidth,
           height: bannerHeight,
