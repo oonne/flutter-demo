@@ -45,6 +45,12 @@ sh ./scripts/print_keystore_info.sh
 ## 安装依赖
 flutter pub get
 
+## 查看本地设备
+flutter devices
+
+## 本地运行
+flutter run --flavor googleplay -d <设备ID>
+
 ## 如果后台在本地运行，需要更新开发环境的环境变量
 sh ./scripts/update_env_ip.sh
 
