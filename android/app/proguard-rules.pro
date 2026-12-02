@@ -38,6 +38,10 @@
 -dontwarn com.bytedance.sdk.openadsdk.downloadnew.core.ITTHttpCallback
 -dontwarn com.bytedance.sdk.openadsdk.downloadnew.core.ITTPermissionCallback
 -dontwarn com.bytedance.sdk.openadsdk.downloadnew.core.TTDownloadEventModel
+-dontwarn com.bytedance.msdk.report.plugin.AdnMaterialWindowCopyUtils
+-dontwarn com.bytedance.msdk.report.plugin.AdnMaterialWindowCopyUtils$CopyRequest
+-dontwarn com.bytedance.msdk.report.plugin.AdnMaterialWindowCopyUtils$CopyRequest
+-dontwarn com.bytedance.msdk.report.plugin.AdnMaterialWindowCopyUtils
 
 # Google 广告相关规则
 -dontwarn com.google.android.gms.ads.identifier.AdvertisingIdClient$Info
@@ -55,6 +59,7 @@
 -dontwarn okhttp3.Response
 -dontwarn okhttp3.ResponseBody
 -dontwarn okhttp3.internal.http2.StreamResetException
+
 
 # Apache Commons NTP 相关规则
 -dontwarn org.apache.commons.net.ntp.NTPUDPClient
