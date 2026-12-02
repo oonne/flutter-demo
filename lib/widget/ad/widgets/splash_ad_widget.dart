@@ -231,7 +231,7 @@ class _SplashAdWidgetState extends State<SplashAdWidget> {
         width: screenWidth, // 广告视图宽度
         height: screenHeight, // 广告视图高度
         hideSkip: false, // 是否隐藏跳过按钮
-        timeout: 3000, // 超时时间
+        timeout: 5000, // 加载超时时间，官方建议大于 3500ms
         // 回调配置
         callBack: FlutterUnionadSplashCallBack(
           // 广告展示成功

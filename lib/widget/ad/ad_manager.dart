@@ -86,7 +86,7 @@ class AdManager {
         // SDK 行为配置
         allowShowNotify: false, // 是否允许 SDK 在通知栏显示提示
         debug: env != 'prod', // 调试模式（生产环境关闭）
-        supportMultiProcess: true, // 是否支持多进程
+        supportMultiProcess: false, // 插件未声明 TTMultiProvider，不支持多进程
         // 主题配置（0-日间模式，1-夜间模式）
         themeStatus: FlutterUnionAdTheme.DAY,
 
